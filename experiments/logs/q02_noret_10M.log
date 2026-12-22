@@ -1,0 +1,9 @@
+passages 5125 (<= 300 chars) | train 7284 | dev 636 | test 886
+run q02_noret_10M | k=0 | params 10,817,382 | max sample len 256
+step     0 | dev answer loss 1.3405 |     1s *
+step   250 | dev answer loss 1.1791 |    12s *
+step   500 | dev answer loss 1.1758 |    24s *
+step   750 | dev answer loss 1.1922 |    36s
+step  1000 | dev answer loss 1.2079 |    48s
+step  1250 | dev answer loss 1.2180 |    59s
+step  1500 | dev answer loss 1.2534 |    71s

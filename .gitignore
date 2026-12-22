@@ -1,0 +1,6 @@
+checkpoints/
+.ipynb_checkpoints/
+__pycache__/
+
+# large intermediate tensors from experiments/pilot_ngram.py
+experiments/pilot/*.pt

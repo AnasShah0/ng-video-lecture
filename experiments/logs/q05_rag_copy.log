@@ -1,0 +1,14 @@
+passages 5125 (<= 300 chars) | train 7284 | dev 636 | test 886
+copy head leak test: max change before perturbed position 0.00e+00 (OK)
+run q05_rag_k2_oracle_ctx1024_copy | k=2 | params 2,727,655 | max sample len 887
+step     0 | dev answer loss 1.7194 |     3s *
+step   250 | dev answer loss 1.1817 |    33s *
+step   500 | dev answer loss 1.1730 |    63s *
+step   750 | dev answer loss 1.1907 |    93s
+step  1000 | dev answer loss 1.1799 |   123s
+step  1250 | dev answer loss 1.1922 |   153s
+step  1500 | dev answer loss 1.2407 |   184s
+step  1750 | dev answer loss 1.2164 |   214s
+step  2000 | dev answer loss 1.2327 |   245s
+best dev answer loss 1.1730 at step 500 | train time 245s
+[q05_rag_k2_oracle_ctx1024_copy] test (886 q): EM 0.002 | word F1 0.276 | char F1 0.637 | 1128s | predictions -> experiments\rag\q05_rag_k2_oracle_ctx1024_copy_test_predictions.jsonl

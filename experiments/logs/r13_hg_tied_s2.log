@@ -1,0 +1,7 @@
+run r13_hg_tied_s2 | vocab 102 | train tokens 1,004,024 | val tokens 111,559 | val windows 435 | params 1,077,222
+step     0 | train 4.6673 | val 4.6810 | val bpc 6.7532 |    0.0s *
+step   250 | train 2.1173 | val 2.0711 | val bpc 2.9880 |   25.0s *
+step   500 | train 1.8961 | val 1.8806 | val bpc 2.7131 |   50.6s *
+step   750 | train 1.7748 | val 1.7738 | val bpc 2.5591 |   76.2s *
+step  1000 | train 1.7020 | val 1.7114 | val bpc 2.4690 |  101.7s *
+step  1250 | train 1.6585 | val 1.6765 | val bpc 2.4186 |  129.4s *

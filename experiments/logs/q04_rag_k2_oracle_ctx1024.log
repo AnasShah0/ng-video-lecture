@@ -1,0 +1,13 @@
+passages 5125 (<= 300 chars) | train 7284 | dev 636 | test 886
+run q04_rag_k2_oracle_ctx1024 | k=2 | params 2,702,886 | max sample len 887
+step     0 | dev answer loss 1.3205 |     3s *
+step   250 | dev answer loss 1.2270 |    30s *
+step   500 | dev answer loss 1.2227 |    56s *
+step   750 | dev answer loss 1.2308 |    82s
+step  1000 | dev answer loss 1.2386 |   107s
+step  1250 | dev answer loss 1.2341 |   132s
+step  1500 | dev answer loss 1.2379 |   158s
+step  1750 | dev answer loss 1.2483 |   183s
+step  2000 | dev answer loss 1.2538 |   208s
+best dev answer loss 1.2227 at step 500 | train time 209s
+[q04_rag_k2_oracle_ctx1024] test (886 q): EM 0.000 | word F1 0.116 | char F1 0.516 | 1222s | predictions -> experiments\rag\q04_rag_k2_oracle_ctx1024_test_predictions.jsonl

@@ -1,0 +1,2 @@
+passages 5125 (<= 300 chars) | train 7284 | dev 636 | test 886
+[legacy_qa_v2] test (886 q): EM 0.000 | word F1 0.180 | char F1 0.584 | 744s | predictions -> experiments\rag\legacy_qa_v2_test_predictions.jsonl

@@ -1,0 +1,13 @@
+passages 5125 (<= 300 chars) | train 7284 | dev 636 | test 886
+run q01_rag_k2 | k=2 | params 2,702,886 | max sample len 858
+step     0 | dev answer loss 3.8616 |     1s *
+step   250 | dev answer loss 1.2452 |    13s *
+step   500 | dev answer loss 1.2322 |    24s *
+step   750 | dev answer loss 1.2405 |    36s
+step  1000 | dev answer loss 1.2461 |    48s
+step  1250 | dev answer loss 1.2460 |    60s
+step  1500 | dev answer loss 1.2474 |    71s
+step  1750 | dev answer loss 1.2512 |    83s
+step  2000 | dev answer loss 1.2603 |    95s
+best dev answer loss 1.2322 at step 500 | train time 95s
+[q01_rag_k2] test (886 q): EM 0.000 | word F1 0.136 | char F1 0.543 | 1230s | predictions -> experiments\rag\q01_rag_k2_test_predictions.jsonl

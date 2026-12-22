@@ -1,0 +1,18 @@
+run r05_swiglu_s1337 | vocab 102 | train tokens 1,004,024 | val tokens 111,559 | val windows 435 | params 10,820,454
+step     0 | train 4.6881 | val 4.6897 | val bpc 6.7658 |    0.0s *
+step   250 | train 2.4267 | val 2.3854 | val bpc 3.4414 |   11.2s *
+step   500 | train 1.8964 | val 1.8832 | val bpc 2.7169 |   22.5s *
+step   750 | train 1.6611 | val 1.6932 | val bpc 2.4428 |   33.9s *
+step  1000 | train 1.5414 | val 1.6189 | val bpc 2.3356 |   45.7s *
+step  1250 | train 1.4706 | val 1.5820 | val bpc 2.2824 |   57.3s *
+step  1500 | train 1.3986 | val 1.5522 | val bpc 2.2394 |   69.2s *
+step  1750 | train 1.3382 | val 1.5303 | val bpc 2.2077 |   80.5s *
+step  2000 | train 1.2806 | val 1.5211 | val bpc 2.1945 |   92.0s *
+step  2250 | train 1.2264 | val 1.5226 | val bpc 2.1966 |  103.4s
+step  2500 | train 1.1682 | val 1.5244 | val bpc 2.1992 |  114.7s
+step  2750 | train 1.1175 | val 1.5324 | val bpc 2.2108 |  126.0s
+step  3000 | train 1.0599 | val 1.5494 | val bpc 2.2353 |  137.3s
+step  3250 | train 0.9988 | val 1.5636 | val bpc 2.2558 |  148.6s
+step  3500 | train 0.9483 | val 1.5973 | val bpc 2.3045 |  159.9s
+early stop: no new best val for 6 evals
+best val 1.5211 (bpc 2.1945) at step 2000 | train time 160s | wall 163s

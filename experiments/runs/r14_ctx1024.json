@@ -1,0 +1,119 @@
+{
+ "run": "r14_ctx1024",
+ "note": "continue pretraining the 2.7M model (ckpt_L6_C192_s1337, val 1.449 @ctx256) at context 1024, batch 16 (same chars/step); val loss is measured on 1024-char windows, so not comparable to ctx-256 rows",
+ "date": "2026-10-11T20:22:26",
+ "params": 2702886,
+ "vocab_size": 102,
+ "tokens_per_step": 16384,
+ "steps_run": 1750,
+ "tokens_total": 28672000,
+ "tokens_at_best": 4096000,
+ "train_time_s": 107.87729096412659,
+ "wall_time_s": 110.25776982307434,
+ "best": {
+  "step": 250,
+  "train_loss": 1.184876733356052,
+  "val_loss": 1.4346411493089464,
+  "val_bpc": 2.06974967156326
+ },
+ "final": {
+  "step": 1750,
+  "train_loss": 1.1247935560014513,
+  "val_loss": 1.4459047670717593,
+  "val_bpc": 2.0859996370521388
+ },
+ "args": {
+  "run": "r14_ctx1024",
+  "note": "continue pretraining the 2.7M model (ckpt_L6_C192_s1337, val 1.449 @ctx256) at context 1024, batch 16 (same chars/step); val loss is measured on 1024-char windows, so not comparable to ctx-256 rows",
+  "no_log": false,
+  "save_ckpt": 1,
+  "data": "data/urdu_books_pretrain.txt",
+  "val_frac": 0.1,
+  "n_layer": 6,
+  "n_head": 3,
+  "n_embd": 192,
+  "block_size": 1024,
+  "dropout": 0.2,
+  "act": "relu",
+  "mlp_hidden": 0,
+  "norm": "rmsnorm",
+  "pos": "rope",
+  "tie": 0,
+  "arch": "gpt",
+  "n_unique": 2,
+  "loops": 3,
+  "levels": 2,
+  "hg_tied": 1,
+  "init": "normal",
+  "batch_size": 16,
+  "max_iters": 20000,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "beta1": 0.9,
+  "beta2": 0.999,
+  "schedule": "constant",
+  "warmup": 0,
+  "min_lr_frac": 0.1,
+  "input_noise": 0.0,
+  "patience": 6,
+  "eval_interval": 250,
+  "eval_seed": 1234,
+  "seed": 1337,
+  "dtype": "bf16",
+  "eval_legacy": "",
+  "init_ckpt": "experiments/checkpoints/ckpt_L6_C192_s1337.pt",
+  "leak_test": false,
+  "load_ckpt": "",
+  "dump_val_probs": ""
+ },
+ "curve": [
+  {
+   "step": 0,
+   "train_loss": 2.808164949770327,
+   "val_loss": 2.8694548430266202,
+   "val_bpc": 4.139748272089324
+  },
+  {
+   "step": 250,
+   "train_loss": 1.184876733356052,
+   "val_loss": 1.4346411493089464,
+   "val_bpc": 2.06974967156326
+  },
+  {
+   "step": 500,
+   "train_loss": 1.1686678815771032,
+   "val_loss": 1.43480235558969,
+   "val_bpc": 2.069982243065049
+  },
+  {
+   "step": 750,
+   "train_loss": 1.1597975536629006,
+   "val_loss": 1.4420219174137823,
+   "val_bpc": 2.0803978691060583
+  },
+  {
+   "step": 1000,
+   "train_loss": 1.1483505831824408,
+   "val_loss": 1.4425853976496943,
+   "val_bpc": 2.0812107992480473
+  },
+  {
+   "step": 1250,
+   "train_loss": 1.1445927619934082,
+   "val_loss": 1.438190566168891,
+   "val_bpc": 2.0748703976651495
+  },
+  {
+   "step": 1500,
+   "train_loss": 1.1341277669977259,
+   "val_loss": 1.4390063285827637,
+   "val_bpc": 2.076047294054187
+  },
+  {
+   "step": 1750,
+   "train_loss": 1.1247935560014513,
+   "val_loss": 1.4459047670717593,
+   "val_bpc": 2.0859996370521388
+  }
+ ]
+}

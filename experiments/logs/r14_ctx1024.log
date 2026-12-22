@@ -1,0 +1,11 @@
+run r14_ctx1024 | vocab 102 | train tokens 1,004,024 | val tokens 111,559 | val windows 108 | params 2,702,886
+step     0 | train 2.8082 | val 2.8695 | val bpc 4.1397 |    0.0s *
+step   250 | train 1.1849 | val 1.4346 | val bpc 2.0697 |   14.9s *
+step   500 | train 1.1687 | val 1.4348 | val bpc 2.0700 |   31.9s
+step   750 | train 1.1598 | val 1.4420 | val bpc 2.0804 |   46.9s
+step  1000 | train 1.1484 | val 1.4426 | val bpc 2.0812 |   62.1s
+step  1250 | train 1.1446 | val 1.4382 | val bpc 2.0749 |   77.4s
+step  1500 | train 1.1341 | val 1.4390 | val bpc 2.0760 |   92.5s
+step  1750 | train 1.1248 | val 1.4459 | val bpc 2.0860 |  107.9s
+early stop: no new best val for 6 evals
+best val 1.4346 (bpc 2.0697) at step 250 | train time 108s | wall 110s

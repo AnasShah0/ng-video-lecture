@@ -1,0 +1,7 @@
+run r12_noise10_s2 | vocab 102 | train tokens 1,004,024 | val tokens 111,559 | val windows 435 | params 2,702,886
+step     0 | train 4.6189 | val 4.6242 | val bpc 6.6714 |    0.0s *
+step   250 | train 2.1115 | val 2.0609 | val bpc 2.9733 |   21.4s *
+step   500 | train 1.8587 | val 1.8367 | val bpc 2.6497 |   43.2s *
+step   750 | train 1.7387 | val 1.7383 | val bpc 2.5079 |   65.5s *
+step  1000 | train 1.6785 | val 1.6847 | val bpc 2.4305 |   86.7s *
+step  1250 | train 1.6283 | val 1.6402 | val bpc 2.3664 |  108.4s *

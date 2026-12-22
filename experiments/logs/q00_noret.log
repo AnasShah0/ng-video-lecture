@@ -1,0 +1,13 @@
+passages 5125 (<= 300 chars) | train 7284 | dev 636 | test 886
+run q00_noret | k=0 | params 2,702,886 | max sample len 308
+step     0 | dev answer loss 1.3211 |     0s *
+step   250 | dev answer loss 1.2246 |     8s *
+step   500 | dev answer loss 1.2153 |    15s *
+step   750 | dev answer loss 1.2235 |    22s
+step  1000 | dev answer loss 1.2266 |    29s
+step  1250 | dev answer loss 1.2308 |    36s
+step  1500 | dev answer loss 1.2352 |    43s
+step  1750 | dev answer loss 1.2379 |    50s
+step  2000 | dev answer loss 1.2453 |    57s
+best dev answer loss 1.2153 at step 500 | train time 57s
+[q00_noret] test (886 q): EM 0.000 | word F1 0.127 | char F1 0.486 | 1067s | predictions -> experiments\rag\q00_noret_test_predictions.jsonl

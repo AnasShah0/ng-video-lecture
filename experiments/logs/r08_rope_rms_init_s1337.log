@@ -1,0 +1,18 @@
+run r08_rope_rms_init_s1337 | vocab 102 | train tokens 1,004,024 | val tokens 111,559 | val windows 435 | params 10,714,086
+step     0 | train 4.6517 | val 4.6371 | val bpc 6.6899 |    0.0s *
+step   250 | train 1.8569 | val 1.8556 | val bpc 2.6770 |   12.4s *
+step   500 | train 1.6122 | val 1.6455 | val bpc 2.3739 |   25.0s *
+step   750 | train 1.5043 | val 1.5706 | val bpc 2.2659 |   37.6s *
+step  1000 | train 1.4290 | val 1.5320 | val bpc 2.2103 |   50.2s *
+step  1250 | train 1.3743 | val 1.5165 | val bpc 2.1879 |   62.8s *
+step  1500 | train 1.3174 | val 1.5109 | val bpc 2.1797 |   75.4s *
+step  1750 | train 1.2724 | val 1.5009 | val bpc 2.1653 |   87.9s *
+step  2000 | train 1.2260 | val 1.4938 | val bpc 2.1551 |  100.4s *
+step  2250 | train 1.1779 | val 1.5044 | val bpc 2.1703 |  113.2s
+step  2500 | train 1.1399 | val 1.5021 | val bpc 2.1671 |  125.7s
+step  2750 | train 1.0943 | val 1.5071 | val bpc 2.1743 |  138.3s
+step  3000 | train 1.0495 | val 1.5147 | val bpc 2.1852 |  150.9s
+step  3250 | train 1.0050 | val 1.5209 | val bpc 2.1942 |  163.4s
+step  3500 | train 0.9636 | val 1.5356 | val bpc 2.2154 |  175.9s
+early stop: no new best val for 6 evals
+best val 1.4938 (bpc 2.1551) at step 2000 | train time 176s | wall 179s

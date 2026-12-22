@@ -1,0 +1,2 @@
+passages 5125 (<= 300 chars) | train 7284 | dev 636 | test 886
+[retrieval_only] EM 0.000 | word F1 0.283 | char F1 0.621

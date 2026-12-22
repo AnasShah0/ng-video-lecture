@@ -1,0 +1,33 @@
+run r10_new_L6_C256_s2 | vocab 102 | train tokens 1,004,024 | val tokens 111,559 | val windows 435 | params 4,783,462
+step     0 | train 4.6799 | val 4.6789 | val bpc 6.7503 |    0.0s *
+step   250 | train 1.9602 | val 1.9298 | val bpc 2.7842 |    7.4s *
+step   500 | train 1.7238 | val 1.7323 | val bpc 2.4992 |   14.7s *
+step   750 | train 1.6213 | val 1.6505 | val bpc 2.3812 |   22.0s *
+step  1000 | train 1.5520 | val 1.5956 | val bpc 2.3020 |   29.4s *
+step  1250 | train 1.5066 | val 1.5651 | val bpc 2.2580 |   36.9s *
+step  1500 | train 1.4652 | val 1.5473 | val bpc 2.2323 |   44.4s *
+step  1750 | train 1.4339 | val 1.5412 | val bpc 2.2235 |   51.9s *
+step  2000 | train 1.4030 | val 1.5240 | val bpc 2.1986 |   59.4s *
+step  2250 | train 1.3723 | val 1.4968 | val bpc 2.1594 |   67.0s *
+step  2500 | train 1.3468 | val 1.5054 | val bpc 2.1718 |   74.5s
+step  2750 | train 1.3215 | val 1.4911 | val bpc 2.1512 |   82.0s *
+step  3000 | train 1.3022 | val 1.4864 | val bpc 2.1444 |   89.6s *
+step  3250 | train 1.2817 | val 1.4778 | val bpc 2.1321 |   97.1s *
+step  3500 | train 1.2623 | val 1.4814 | val bpc 2.1372 |  104.6s
+step  3750 | train 1.2396 | val 1.4754 | val bpc 2.1285 |  112.1s *
+step  4000 | train 1.2202 | val 1.4751 | val bpc 2.1281 |  119.6s *
+step  4250 | train 1.2037 | val 1.4818 | val bpc 2.1377 |  127.1s
+step  4500 | train 1.1836 | val 1.4730 | val bpc 2.1251 |  134.7s *
+step  4750 | train 1.1736 | val 1.4812 | val bpc 2.1369 |  142.3s
+step  5000 | train 1.1548 | val 1.4788 | val bpc 2.1334 |  149.8s
+step  5250 | train 1.1348 | val 1.4773 | val bpc 2.1313 |  157.3s
+step  5500 | train 1.1209 | val 1.4776 | val bpc 2.1317 |  164.9s
+step  5750 | train 1.1046 | val 1.4726 | val bpc 2.1245 |  172.4s *
+step  6000 | train 1.0923 | val 1.4752 | val bpc 2.1282 |  179.9s
+step  6250 | train 1.0762 | val 1.4820 | val bpc 2.1381 |  187.5s
+step  6500 | train 1.0619 | val 1.5000 | val bpc 2.1641 |  195.0s
+step  6750 | train 1.0468 | val 1.4947 | val bpc 2.1563 |  202.6s
+step  7000 | train 1.0352 | val 1.4938 | val bpc 2.1551 |  210.1s
+step  7250 | train 1.0235 | val 1.5084 | val bpc 2.1762 |  217.6s
+early stop: no new best val for 6 evals
+best val 1.4726 (bpc 2.1245) at step 5750 | train time 218s | wall 222s

@@ -1,0 +1,19 @@
+run r04_rope_s3 | vocab 102 | train tokens 1,004,024 | val tokens 111,559 | val windows 435 | params 10,719,078
+step     0 | train 4.8144 | val 4.8115 | val bpc 6.9416 |    0.0s *
+step   250 | train 1.9522 | val 1.9268 | val bpc 2.7799 |   12.8s *
+step   500 | train 1.6888 | val 1.7065 | val bpc 2.4619 |   25.6s *
+step   750 | train 1.5714 | val 1.6172 | val bpc 2.3332 |   38.4s *
+step  1000 | train 1.5031 | val 1.5757 | val bpc 2.2732 |   51.1s *
+step  1250 | train 1.4408 | val 1.5446 | val bpc 2.2284 |   63.9s *
+step  1500 | train 1.3937 | val 1.5275 | val bpc 2.2038 |   76.7s *
+step  1750 | train 1.3480 | val 1.5092 | val bpc 2.1773 |   89.4s *
+step  2000 | train 1.3099 | val 1.4947 | val bpc 2.1564 |  102.4s *
+step  2250 | train 1.2737 | val 1.4877 | val bpc 2.1463 |  115.1s *
+step  2500 | train 1.2339 | val 1.4937 | val bpc 2.1550 |  127.9s
+step  2750 | train 1.1970 | val 1.4887 | val bpc 2.1477 |  140.7s
+step  3000 | train 1.1591 | val 1.5007 | val bpc 2.1650 |  153.5s
+step  3250 | train 1.1275 | val 1.5088 | val bpc 2.1767 |  166.2s
+step  3500 | train 1.0858 | val 1.5078 | val bpc 2.1753 |  179.0s
+step  3750 | train 1.0583 | val 1.5145 | val bpc 2.1850 |  191.9s
+early stop: no new best val for 6 evals
+best val 1.4877 (bpc 2.1463) at step 2250 | train time 192s | wall 196s

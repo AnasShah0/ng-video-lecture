@@ -1,0 +1,13 @@
+passages 5125 (<= 300 chars) | train 7284 | dev 636 | test 886
+run q03_rag_k2_oracle | k=2 | params 2,702,886 | max sample len 887
+step     0 | dev answer loss 3.8616 |     2s *
+step   250 | dev answer loss 1.2418 |    29s *
+step   500 | dev answer loss 1.2374 |    54s *
+step   750 | dev answer loss 1.2434 |    79s
+step  1000 | dev answer loss 1.2426 |   105s
+step  1250 | dev answer loss 1.2448 |   131s
+step  1500 | dev answer loss 1.2462 |   156s
+step  1750 | dev answer loss 1.2536 |   182s
+step  2000 | dev answer loss 1.2594 |   208s
+best dev answer loss 1.2374 at step 500 | train time 208s
+[q03_rag_k2_oracle] test (886 q): EM 0.000 | word F1 0.118 | char F1 0.517 | 1345s | predictions -> experiments\rag\q03_rag_k2_oracle_test_predictions.jsonl
